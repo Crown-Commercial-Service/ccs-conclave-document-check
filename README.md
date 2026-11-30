@@ -29,10 +29,10 @@ This is a Ruby on Rails application that takes a unchecked_document_id and runs 
 `echo 'eval "$(rbenv init -)"' >> ~/.bash_profile`
 `source ~/.bash_profile`
 
-##### 4. Build ruby 3.3.3 with rbenv
+##### 4. Build ruby 3.4.13 with rbenv
 
-`rbenv install 3.3.3`
-`rbenv global 3.3.3`
+`rbenv install 3.4.13`
+`rbenv global 3.4.13`
 
 ##### 5. Install rails X.X.X
 
